@@ -39,7 +39,7 @@ export default function AdminLayout({
 
         {/* Scrollable Main View */}
         <main className="flex-1 overflow-y-auto flex flex-col">
-          <div className="p-4 md:p-8 flex-grow">
+          <div className="p-3 sm:p-4 md:p-8 flex-grow">
             <div className="mx-auto max-w-6xl">
               {children}
             </div>

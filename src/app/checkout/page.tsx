@@ -108,7 +108,7 @@ function CheckoutContent() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 items-start">
           {/* Left Column: Payment Section */}
           <div className="lg:col-span-7 space-y-8">
-            <div className="glass-card rounded-3xl p-8 shadow-xl relative overflow-hidden">
+            <div className="glass-card rounded-3xl p-6 sm:p-8 shadow-xl relative overflow-hidden">
                <div className="absolute top-0 right-0 p-4 opacity-10">
                  <Lock className="h-12 w-12" />
                </div>
@@ -236,7 +236,7 @@ function CheckoutContent() {
 
           {/* Right Column: Summary Section */}
           <div className="lg:col-span-5">
-            <div className="glass-card rounded-3xl p-8 sticky top-12 border border-white dark:border-zinc-800 shadow-lg">
+            <div className="glass-card rounded-3xl p-6 sm:p-8 sticky top-12 border border-white dark:border-zinc-800 shadow-lg">
                <h3 className="text-xl font-bold mb-6">Order Summary</h3>
                
                <div className="flex items-center gap-4 p-4 rounded-2xl bg-secondary-50 dark:bg-zinc-800/50 mb-8">

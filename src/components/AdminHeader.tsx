@@ -28,8 +28,8 @@ export function AdminHeader({ onMenuClick }: AdminHeaderProps) {
           <Menu size={20} />
         </button>
 
-        <h2 className="text-sm font-semibold capitalize text-gray-900 dark:text-gray-100 hidden xs:block">
-          <span className="text-gray-400 font-normal hidden sm:inline">Admin / </span> {pageTitle}
+        <h2 className="text-sm font-semibold capitalize text-gray-900 dark:text-gray-100 hidden sm:block">
+          <span className="text-gray-400 font-normal hidden md:inline">Admin / </span> {pageTitle}
         </h2>
       </div>
 

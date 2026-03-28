@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import BottomNav from "@/components/layout/BottomNav";
 import { createClient } from "@/utils/supabase/server";
 import { ThemeProvider } from "@/components/theme-provider";
 import { headers } from "next/headers";
@@ -106,8 +107,9 @@ export default async function RootLayout({
           ) : (
             <>
               {!isAdminPath && <Navbar />}
-              <main className="flex-grow">{children}</main>
+              <main className={`flex-grow ${!isAdminPath ? "pb-20 md:pb-0" : ""}`}>{children}</main>
               {!isAdminPath && <Footer />}
+              <BottomNav />
             </>
           )}
         </ThemeProvider>

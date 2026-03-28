@@ -22,7 +22,7 @@ export default function ToolCard({ title, description, icon: Icon, href, color, 
         >
             <Link
                 href={href}
-                className="glass-card group relative flex h-full flex-col overflow-hidden rounded-3xl p-8 transition-all hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary-500/10 active:scale-[0.98]"
+                className="glass-card group relative flex h-full flex-col overflow-hidden rounded-3xl p-6 sm:p-8 transition-all hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary-500/10 active:scale-[0.98]"
             >
                 {/* Background Glow */}
                 <div className={cn(

@@ -115,7 +115,7 @@ export function AdminSidebar({ isOpen, onClose }: AdminSidebarProps) {
             animate={{ x: 0 }}
             exit={{ x: "-100%" }}
             transition={{ type: "spring", damping: 25, stiffness: 200 }}
-            className="fixed inset-y-0 left-0 w-72 max-w-[80vw] z-50 bg-white dark:bg-zinc-900 shadow-2xl flex flex-col md:hidden"
+            className="fixed inset-y-0 left-0 w-72 max-w-[85vw] z-50 bg-white/90 dark:bg-zinc-900/90 backdrop-blur-xl shadow-2xl flex flex-col md:hidden border-r border-white/20 dark:border-zinc-800/50"
           >
             {sidebarContent}
           </motion.aside>

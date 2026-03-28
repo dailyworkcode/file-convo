@@ -61,15 +61,15 @@ export default function Navbar() {
         <nav className="glass sticky top-0 z-50 w-full border-b border-border shadow-sm">
             <div className="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
                 <div className="flex items-center gap-2">
-                    <Link href="/" className="flex items-center gap-2 transition-opacity hover:opacity-90">
+                    <Link href="/" className="flex items-center gap-2 transition-opacity hover:opacity-90 w-full justify-center md:justify-start">
                         {settings?.site_logo ? (
-                            <img src={settings.site_logo} alt={siteName} className="h-8 w-auto" />
+                            <img src={settings.site_logo} alt={siteName} className="h-8 md:h-9 w-auto" />
                         ) : (
-                            <div className="glow-primary flex h-11 w-11 items-center justify-center rounded-2xl bg-primary-600 text-white shadow-xl shadow-primary-500/30 transition-transform hover:scale-105 active:scale-95">
-                                <FileCode2 className="h-6 w-6" />
+                            <div className="glow-primary flex h-10 w-10 md:h-11 md:w-11 items-center justify-center rounded-2xl bg-primary-600 text-white shadow-xl shadow-primary-500/30 transition-transform hover:scale-105 active:scale-95">
+                                <FileCode2 className="h-5 w-5 md:h-6 md:w-6" />
                             </div>
                         )}
-                        <span className="bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text text-xl font-bold tracking-tight text-transparent sm:text-2xl">
+                        <span className="bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text text-lg md:text-xl font-bold tracking-tight text-transparent sm:text-2xl">
                             {siteName}
                         </span>
                     </Link>
@@ -125,20 +125,19 @@ export default function Navbar() {
                 </div>
             </div>
 
-            {/* Mobile Navigation */}
+            {/* Mobile Navigation - Only for secondary links not in BottomNav */}
             {isOpen && (
-                <div className="border-t border-secondary-200 bg-background px-4 py-4 dark:border-secondary-800 md:hidden">
+                <div className="border-t border-secondary-200 bg-background px-4 py-4 dark:border-secondary-800 md:hidden absolute left-0 right-0 top-16 shadow-2xl animate-in slide-in-from-top duration-300">
                     <div className="flex flex-col gap-4">
-                        <Link href="/pricing" onClick={() => setIsOpen(false)} className="text-base font-medium text-secondary-600 dark:text-secondary-400">
-                            Pricing
-                        </Link>
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-secondary-400 px-2">More Links</p>
                         {navPages.map((page) => (
                             <Link 
                                 key={page.slug} 
                                 href={page.slug} 
                                 onClick={() => setIsOpen(false)}
-                                className="text-base font-medium text-secondary-600 dark:text-secondary-400"
+                                className="flex items-center gap-3 px-4 py-3 rounded-2xl bg-secondary-50 dark:bg-secondary-900/50 text-base font-medium text-secondary-700 dark:text-secondary-300 transition-all hover:bg-primary-50 hover:text-primary-600"
                             >
+                                <span className="h-1.5 w-1.5 rounded-full bg-primary-500" />
                                 {page.title}
                             </Link>
                         ))}

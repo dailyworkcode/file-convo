@@ -212,7 +212,7 @@ export default function ToolPage({ title, description, icon: Icon, acceptedTypes
     };
 
     return (
-        <div className="container mx-auto px-4 py-12 sm:px-6 lg:px-8">
+        <div className="container mx-auto px-4 py-8 sm:py-12 sm:px-6 lg:px-8">
             <Link
                 href="/"
                 className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-secondary-600 transition-colors hover:text-primary-600 dark:text-secondary-400"
@@ -237,7 +237,7 @@ export default function ToolPage({ title, description, icon: Icon, acceptedTypes
                     </p>
                 </div>
 
-                <div className="rounded-[2.5rem] bg-white p-8 shadow-2xl shadow-primary-500/5 dark:bg-card">
+                <div className="rounded-[2rem] sm:rounded-[2.5rem] bg-white p-5 sm:p-8 shadow-2xl shadow-primary-500/5 dark:bg-card">
                     {status === "idle" || status === "error" ? (
                         <div className="space-y-8">
                             <FileUploader
@@ -454,8 +454,8 @@ export default function ToolPage({ title, description, icon: Icon, acceptedTypes
                         </div>
                     ) : status === "completed" ? (
                         <div className="space-y-8 text-center">
-                            <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-green-100 text-green-600 dark:bg-green-900/20">
-                                <Download className="h-10 w-10" />
+                            <div className="mx-auto flex h-20 w-20 sm:h-24 sm:w-24 items-center justify-center rounded-full bg-green-100 text-green-600 dark:bg-green-900/20">
+                                <Download className="h-8 w-8 sm:h-10 sm:w-10" />
                             </div>
                             <div>
                                 <h3 className="text-2xl font-bold text-secondary-900 dark:text-white">Conversion Successful!</h3>

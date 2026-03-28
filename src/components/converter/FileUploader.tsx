@@ -111,7 +111,7 @@ export default function FileUploader({ onFileSelect, acceptedTypes, maxSizeMB = 
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: -10 }}
                         className={cn(
-                            "relative flex flex-col items-center justify-center rounded-[2rem] border-2 border-dashed p-12 transition-all cursor-pointer",
+                            "relative flex flex-col items-center justify-center rounded-[2rem] border-2 border-dashed p-8 sm:p-12 transition-all cursor-pointer",
                             isDragging
                                 ? "border-primary-500 bg-primary-50/50 dark:bg-primary-900/10"
                                 : "border-secondary-200 bg-secondary-50/30 hover:border-primary-300 hover:bg-white dark:border-secondary-800 dark:bg-secondary-900/10 dark:hover:border-primary-700"
@@ -130,8 +130,8 @@ export default function FileUploader({ onFileSelect, acceptedTypes, maxSizeMB = 
                             onChange={handleFileInput}
                         />
 
-                        <div className="mb-6 flex h-20 w-20 items-center justify-center rounded-3xl bg-white text-primary-600 shadow-xl shadow-primary-500/10 dark:bg-secondary-900">
-                            <Upload className="h-10 w-10" />
+                        <div className="mb-4 sm:mb-6 flex h-16 w-16 sm:h-20 sm:w-20 items-center justify-center rounded-2xl sm:rounded-3xl bg-white text-primary-600 shadow-xl shadow-primary-500/10 dark:bg-secondary-900">
+                            <Upload className="h-8 w-8 sm:h-10 sm:w-10" />
                         </div>
 
                         <h3 className="mb-2 text-2xl font-bold text-secondary-900 dark:text-white text-center">
@@ -157,7 +157,7 @@ export default function FileUploader({ onFileSelect, acceptedTypes, maxSizeMB = 
                                     initial={{ opacity: 0, scale: 0.95 }}
                                     animate={{ opacity: 1, scale: 1 }}
                                     exit={{ opacity: 0, scale: 0.95 }}
-                                    className="flex items-center justify-between rounded-[2rem] border border-secondary-200 bg-white p-6 shadow-sm dark:border-secondary-800 dark:bg-card"
+                                    className="flex items-center justify-between rounded-3xl border border-secondary-200 bg-white p-4 sm:p-6 shadow-sm dark:border-secondary-800 dark:bg-card"
                                 >
                                     <div className="flex items-center gap-4">
                                         <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-secondary-100 text-secondary-600 dark:bg-secondary-800 dark:text-secondary-400">
